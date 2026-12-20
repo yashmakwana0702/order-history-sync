@@ -1,0 +1,12 @@
+{
+  "response": {
+    "snippets": [
+      {
+        "widget_type": "order_history_container_vr",
+        "tracking": { "common_attributes": { "order_id": "BLK0999", "order_status": "DELIVERED" } },
+        "action": { "deeplink": "blinkit://order_details?order_id=BLK0999&cart_id=554999" }
+      }
+    ],
+    "pagination": {}
+  }
+}

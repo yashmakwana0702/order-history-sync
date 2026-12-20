@@ -1,0 +1,38 @@
+{
+  "endOfPage": true,
+  "widgets": [
+    {
+      "widgetName": "SHIPMENT_WIDGET_2",
+      "data": {
+        "items": [
+          {
+            "orderProductsV2": {
+              "sectionData": [
+                {
+                  "orderProducts": [
+                    {
+                      "storeProduct": { "product": { "name": "Cappuccino", "brand": "Zepto Cafe" }, "mrp": 15000 },
+                      "quantityFulfilled": 1,
+                      "totalFinalSellingPrice": 15000
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "widgetName": "BILL_INFO_WEB",
+      "data": {
+        "items": [
+          { "leftStructureInfos": [{ "text": "Item Total" }], "rightStructureInfos": [{ "text": "₹460" }, { "text": "₹346" }] },
+          { "leftStructureInfos": [{ "text": "Delivery Fee" }], "rightStructureInfos": [{ "text": "₹35" }, { "text": "FREE" }] },
+          { "leftStructureInfos": [], "rightStructureInfos": [] },
+          { "leftStructureInfos": [{ "text": "Total Bill" }], "rightStructureInfos": [{ "text": "₹346" }] }
+        ]
+      }
+    }
+  ]
+}

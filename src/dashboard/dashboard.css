@@ -1,0 +1,154 @@
+body {
+  font-family: system-ui, sans-serif;
+  margin: 0;
+  padding: 24px;
+  color: #1a1a1a;
+  max-width: 1200px;
+}
+
+h1 {
+  font-size: 20px;
+}
+
+h2,
+h3 {
+  margin-top: 28px;
+}
+
+.export-menu {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: flex-start;
+  padding: 10px;
+  background: #f7f7f8;
+  border-radius: 6px;
+  font-size: 13px;
+  margin-bottom: 16px;
+}
+
+.filters fieldset {
+  border: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.filters legend {
+  font-weight: 600;
+  font-size: 12px;
+}
+
+.kpi-row {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.kpi {
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 6px;
+  padding: 10px;
+  text-align: center;
+}
+
+.kpi-value {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.kpi-label {
+  font-size: 11px;
+  color: #666;
+}
+
+.charts-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.chart-box {
+  border: 1px solid #e5e5e5;
+  border-radius: 6px;
+  padding: 10px;
+}
+
+.chart-box h3 {
+  margin-top: 0;
+  font-size: 13px;
+}
+
+.heatmap {
+  display: grid;
+  grid-template-columns: 40px repeat(24, 1fr);
+  gap: 2px;
+  font-size: 10px;
+}
+
+.heatmap-row-label,
+.heatmap-hour-label {
+  text-align: center;
+  color: #666;
+}
+
+.heatmap-cell {
+  text-align: center;
+  border-radius: 2px;
+  min-height: 16px;
+}
+
+.tables-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+table.items,
+table.orders,
+table.health {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 12px;
+}
+
+table.items th,
+table.items td,
+table.orders th,
+table.orders td,
+table.health th,
+table.health td {
+  text-align: left;
+  padding: 5px 8px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+tr.order-detail td {
+  color: #555;
+  background: #fafafa;
+  font-size: 11px;
+}
+
+button.expand {
+  padding: 2px 8px;
+}
+
+.attention {
+  color: #8a6400;
+}
+
+button {
+  font-size: 13px;
+  padding: 6px 12px;
+  cursor: pointer;
+}

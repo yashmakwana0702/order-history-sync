@@ -1,0 +1,34 @@
+{
+  "response": {
+    "snippets": [
+      {
+        "widget_type": "order_status_header",
+        "data": { "title": { "text": "Order placed on Mon, 14 Sep'26, 6:10 PM" } }
+      },
+      {
+        "widget_type": "z_v3_image_text_snippet_type_30",
+        "data": {
+          "title": { "text": "Maggi Noodles" },
+          "subtitle1": { "text": "70 g x 5" },
+          "subtitle3": { "text": "₹70" }
+        }
+      },
+      {
+        "widget_type": "cart_bill_item",
+        "data": { "left_header": { "text": "Item total" }, "right_header": { "text": "₹500" } }
+      },
+      {
+        "widget_type": "cart_bill_item",
+        "data": { "left_header": { "text": "Handling charge" }, "right_header": { "text": "₹10" } }
+      },
+      {
+        "widget_type": "cart_bill_item",
+        "data": { "left_header": { "text": "Delivery charges" }, "right_header": { "text": "₹20" } }
+      },
+      {
+        "widget_type": "cart_bill_item",
+        "data": { "left_header": { "text": "Bill total" }, "right_header": { "text": "₹530" } }
+      }
+    ]
+  }
+}

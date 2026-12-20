@@ -1,0 +1,28 @@
+{
+  "endOfPage": false,
+  "nextPageParams": { "cursor": "abc" },
+  "widgets": [
+    {
+      "widgetName": "SHIPMENT_WIDGET_1",
+      "data": {
+        "items": [
+          {
+            "orderProductsV2": {
+              "sectionData": [
+                {
+                  "orderProducts": [
+                    {
+                      "storeProduct": { "product": { "name": "Amul Milk 1L", "brand": "Amul" }, "mrp": 7000 },
+                      "quantityFulfilled": 2,
+                      "totalFinalSellingPrice": 12000
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

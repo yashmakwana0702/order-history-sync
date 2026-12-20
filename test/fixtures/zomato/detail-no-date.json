@@ -1,0 +1,11 @@
+{
+  "details": {
+    "order": {
+      "totalCost": 0,
+      "items": { "dish": [], "charge": [], "voucher_discount": [], "savings": [] }
+    },
+    "currentStatus": "Cancelled",
+    "paymentMethod": null,
+    "resInfo": { "name": "Test Place" }
+  }
+}

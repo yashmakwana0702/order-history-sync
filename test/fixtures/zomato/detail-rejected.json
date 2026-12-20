@@ -1,0 +1,12 @@
+{
+  "details": {
+    "order": {
+      "totalCost": 0,
+      "items": { "dish": [], "charge": [], "tax": [], "platform_charge": [] }
+    },
+    "orderDate": "December 11, 2026 at 9:00 PM",
+    "currentStatus": "REJECTED",
+    "paymentMethod": null,
+    "resInfo": { "name": "Test Place" }
+  }
+}

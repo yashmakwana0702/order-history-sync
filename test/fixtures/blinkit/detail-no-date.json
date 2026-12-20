@@ -1,0 +1,22 @@
+{
+  "response": {
+    "snippets": [
+      {
+        "widget_type": "z_v3_image_text_snippet_type_30",
+        "data": {
+          "title": { "text": "Maggi Noodles" },
+          "subtitle1": { "text": "70 g x 5" },
+          "subtitle3": { "text": "₹70" }
+        }
+      },
+      {
+        "widget_type": "cart_bill_item",
+        "data": { "left_header": { "text": "Item total" }, "right_header": { "text": "₹500" } }
+      },
+      {
+        "widget_type": "cart_bill_item",
+        "data": { "left_header": { "text": "Bill total" }, "right_header": { "text": "₹500" } }
+      }
+    ]
+  }
+}

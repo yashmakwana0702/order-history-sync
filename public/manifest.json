@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Order History Sync",
+  "version": "0.1.0",
+  "description": "Syncs full order history from food & grocery delivery platforms into local storage.",
+  "permissions": ["storage", "unlimitedStorage", "scripting", "tabs", "webRequest"],
+  "host_permissions": [
+    "https://www.zomato.com/*",
+    "https://www.swiggy.com/*",
+    "https://instamart.in/*",
+    "https://blinkit.com/*",
+    "https://www.zepto.com/*",
+    "https://bff-gateway.zepto.com/*"
+  ],
+  "background": {
+    "service_worker": "sw.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  }
+}

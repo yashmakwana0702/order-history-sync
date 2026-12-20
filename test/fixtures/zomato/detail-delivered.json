@@ -1,0 +1,39 @@
+{
+  "details": {
+    "order": {
+      "totalCost": 388,
+      "items": {
+        "dish": [
+          { "itemName": "Chicken Biryani", "quantity": 1, "unitCost": 300, "totalCost": 300, "tagSlugs": ["non-veg", "dt-spicy"] },
+          { "itemName": "Veg Spring Roll", "quantity": 2, "unitCost": 50, "totalCost": 100, "tagSlugs": ["veg"] }
+        ],
+        "charge": [
+          { "itemName": "Delivery Charge", "totalCost": 30, "displayCost": "FREE" },
+          { "itemName": "Packaging Charge", "totalCost": 15 }
+        ],
+        "tax": [
+          { "itemName": "GST", "totalCost": 14, "displayCost": "₹18" }
+        ],
+        "platform_charge": [
+          { "itemName": "Platform fee", "totalCost": 10 }
+        ],
+        "voucher_discount": [
+          { "itemName": "Coupon - (EATSAVE140)", "totalCost": 40 }
+        ],
+        "salt_discount": [
+          { "itemName": "Salt Discount", "totalCost": 10 }
+        ],
+        "timed_offer_discount": [
+          { "itemName": "Timed Offer Discount", "totalCost": 5 }
+        ],
+        "savings": [
+          { "itemName": "You saved on this order", "totalCost": 55 }
+        ]
+      }
+    },
+    "orderDate": "December 10, 2026 at 8:45 PM",
+    "currentStatus": "DELIVERED",
+    "paymentMethod": "UPI",
+    "resInfo": { "name": "Test Biryani House" }
+  }
+}

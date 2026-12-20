@@ -1,0 +1,39 @@
+{
+  "statusCode": 0,
+  "data": {
+    "orders": [
+      {
+        "order_id": "IM1001",
+        "created_at": 1765000000000,
+        "history_status": "DELIVERED",
+        "order_data_v2": { "total": { "units": "261", "nanos": 500000000 } },
+        "order_data": {
+          "orders": [
+            {
+              "order_jobs": [
+                {
+                  "metadata": "{\"bill\":{\"billedItems\":[{\"item\":{\"itemId\":\"IT100\",\"name\":\"Toor Dal 1kg\"},\"storeId\":\"ST1\",\"quantity\":2,\"bill\":{\"totalCost\":180}},{\"item\":{\"itemId\":\"IT200\",\"name\":\"Milk 1L\"},\"storeId\":\"ST1\",\"quantity\":1,\"bill\":{\"totalCost\":60}}]},\"billView\":[{\"text\":{\"text\":\"Item Bill\"},\"amount\":{\"text\":\"₹240.00\"}},{\"text\":{\"text\":\"Handling Fee\"},\"amount\":{\"text\":\"₹5.00\"}},{\"text\":{\"text\":\"Delivery fee\"},\"amount\":{\"text\":\"₹20.00\"}},{\"text\":{\"text\":\"Late Night Fee\"},\"amount\":{\"text\":\"₹8.50\"}},{\"text\":{\"text\":\"Demand Surge Fee\"},\"amount\":{\"text\":\"₹3.00\"}},{\"text\":{\"text\":\"CouponLess offer\"},\"amount\":{\"text\":\"-₹10.00\"}},{\"text\":{\"text\":\"Coupon Discount \"},\"amount\":{\"text\":\"-₹5.00\"}},{\"text\":{\"text\":\"Grand Total\"},\"amount\":{\"text\":\"₹261.50\"}}],\"address\":{\"annotation\":\"Home\",\"line1\":\"123 Fake St\",\"phone\":\"9999999999\",\"name\":\"Test User\"}}"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "order_id": "IM1000",
+        "created_at": 1764900000000,
+        "history_status": "CANCELLED",
+        "order_data_v2": { "total": { "units": "0", "nanos": 0 } },
+        "order_data": {
+          "orders": [
+            {
+              "order_jobs": [
+                { "metadata": "{\"bill\":{\"billedItems\":[],\"billView\":[]},\"address\":{\"annotation\":\"Work\"}}" }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "orders": [
+    {
+      "id": "Z1001",
+      "status": "DELIVERED",
+      "placedTime": "2026-12-10T15:00:00.000Z",
+      "grandTotalAmount": 34600,
+      "isArchived": false,
+      "productsNamesAndCounts": [{ "name": "Amul Milk 1L", "count": 2 }]
+    },
+    {
+      "id": "Z1000",
+      "status": "ARRIVED",
+      "placedTime": "2026-12-09T10:30:00.000Z",
+      "grandTotalAmount": 20000,
+      "isArchived": false,
+      "productsNamesAndCounts": [{ "name": "Bread", "count": 1 }]
+    }
+  ],
+  "endOfList": true
+}

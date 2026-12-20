@@ -1,0 +1,60 @@
+body {
+  font-family: system-ui, sans-serif;
+  width: 520px;
+  margin: 0;
+  padding: 12px;
+  color: #1a1a1a;
+}
+
+h1 {
+  font-size: 16px;
+  margin: 0 0 8px;
+}
+
+.top-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+table.platforms {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+table.platforms th,
+table.platforms td {
+  text-align: left;
+  padding: 4px 6px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.status-signed_in {
+  color: #0a7d2c;
+}
+
+.status-not_signed_in {
+  color: #b32424;
+}
+
+.status-unreachable,
+.status-checking {
+  color: #8a6400;
+}
+
+td.progress {
+  font-size: 11px;
+  color: #444;
+  white-space: nowrap;
+}
+
+button.pause {
+  color: #8a6400;
+}
+
+button {
+  font-size: 12px;
+  padding: 4px 8px;
+  cursor: pointer;
+}

@@ -1,0 +1,18 @@
+This project references prior work while building its own, independent implementation.
+
+- Snackalytics (https://github.com/sibi-sharanyan/Snackalytics), licensed Apache-2.0.
+  Used as reference for Zomato and Swiggy Food field names and endpoint shapes
+  (src/pages/Popup/Popup.tsx, src/types/index.ts). No code was copied; this
+  project is a fresh TypeScript/Vite implementation.
+
+- dhaniya-mirchi (https://github.com/akhiljoe/dhaniya-mirchi), licensed MIT.
+  Used as reference for the Blinkit order_history/order_details endpoints and
+  SDUI widget parsing approach (src/platforms/blinkit.ts), and for Instamart's
+  list/detail field names (src/platforms/instamart.ts). No code was copied;
+  this project is a fresh TypeScript/Vite implementation.
+
+- blinkcli (https://github.com/maheshrijal/blinkcli), licensed MIT.
+  Second confirmation of the Blinkit order_history endpoint.
+
+- exporter-for-swiggy (https://github.com/siddharthaasal/exporter-for-swiggy), no licence file.
+  Read only, for Swiggy field names; no code was copied.

@@ -1,0 +1,50 @@
+{
+  "response": {
+    "snippets": [
+      {
+        "widget_type": "order_status_header",
+        "data": { "title": { "text": "Order placed on Sun, 13 Sep'26, 9:58 PM" } }
+      },
+      {
+        "widget_type": "z_v3_image_text_snippet_type_30",
+        "data": {
+          "title": { "text": "Amul Butter 500g" },
+          "subtitle1": { "text": "500 g x 2" },
+          "subtitle3": { "text": "~~<regular-200|{grey-600|₹1,000}>~~ ₹880" }
+        }
+      },
+      {
+        "widget_type": "z_v3_image_text_snippet_type_30",
+        "data": {
+          "title": { "text": "Tata Salt 1kg" },
+          "subtitle1": { "text": "1 kg x 1" },
+          "subtitle3": { "text": "₹25" }
+        }
+      },
+      {
+        "widget_type": "cart_bill_item",
+        "data": { "left_header": { "text": "MRP" }, "right_header": { "text": "₹1,000" } }
+      },
+      {
+        "widget_type": "cart_bill_item",
+        "data": { "left_header": { "text": "Item total" }, "right_header": { "text": "₹905" } }
+      },
+      {
+        "widget_type": "cart_bill_item",
+        "data": { "left_header": { "text": "Product discount" }, "right_header": { "text": "-₹95" } }
+      },
+      {
+        "widget_type": "cart_bill_item",
+        "data": { "left_header": { "text": "Handling charge" }, "right_header": { "text": "₹15" } }
+      },
+      {
+        "widget_type": "cart_bill_item",
+        "data": { "left_header": { "text": "Delivery charges" }, "right_header": { "text": "~~₹30~~ FREE" } }
+      },
+      {
+        "widget_type": "cart_bill_item",
+        "data": { "left_header": { "text": "Bill total" }, "right_header": { "text": "₹920" } }
+      }
+    ]
+  }
+}

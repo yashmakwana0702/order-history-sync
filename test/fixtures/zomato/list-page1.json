@@ -1,0 +1,12 @@
+{
+  "entities": {
+    "ORDER": {
+      "123456": { "orderId": "Z1001", "hashId": "abc123hash", "statusText": "Delivered" },
+      "123457": { "orderId": "Z1002", "hashId": "def456hash", "statusText": "Cancelled" },
+      "123458": { "hashId": "ghi789hash", "statusText": "Delivered" }
+    }
+  },
+  "sections": {
+    "SECTION_USER_ORDER_HISTORY": { "totalPages": 2 }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "response": {
+    "snippets": [
+      {
+        "widget_type": "order_history_container_vr",
+        "tracking": { "common_attributes": { "order_id": "BLK1001", "order_status": "DELIVERED" } },
+        "action": { "deeplink": "blinkit://order_details?order_id=BLK1001&cart_id=555111" }
+      },
+      {
+        "widget_type": "order_history_container_vr",
+        "tracking": { "common_attributes": { "order_id": "BLK1000", "order_status": "CANCELLED" } },
+        "action": { "deeplink": "blinkit://order_details?order_id=BLK1000&cart_id=555000" }
+      }
+    ],
+    "pagination": { "next_url": "https://blinkit.com/v1/layout/order_history?page=2" }
+  },
+  "postback_params": { "page": 2, "token": "abc123" }
+}

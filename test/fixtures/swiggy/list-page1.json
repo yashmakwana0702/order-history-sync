@@ -1,0 +1,50 @@
+{
+  "statusCode": 0,
+  "statusMessage": "success",
+  "data": {
+    "orders": [
+      {
+        "order_id": "S2001",
+        "order_time": "2026-12-15 20:30:00",
+        "order_status": "Delivered",
+        "restaurant_name": "Test Pizza Place",
+        "item_total": "350",
+        "order_discount": "50",
+        "coupon_code": "FLAT50",
+        "order_delivery_charge": "40",
+        "restaurant_packing_charges": "10",
+        "convenience_fees": "5",
+        "convenience_fees_with_tax": "6",
+        "order_restaurant_bill": "378",
+        "total_tax_including_platform_fee": "20",
+        "order_total": "374",
+        "order_total_with_tip": "394",
+        "payment_method": "Card",
+        "order_items": [
+          { "name": "Margherita Pizza", "quantity": "1", "final_price": "250.00", "is_veg": "1" },
+          { "name": "Garlic Bread", "quantity": "1", "final_price": "100.00", "is_veg": "1" }
+        ]
+      },
+      {
+        "order_id": "S2000",
+        "order_time": "2026-12-14 12:00:00",
+        "order_status": "Cancelled",
+        "restaurant_name": "Test Burger Joint",
+        "item_total": "200",
+        "order_discount": "0",
+        "coupon_code": null,
+        "order_delivery_charge": "30",
+        "restaurant_packing_charges": "5",
+        "convenience_fees": "5",
+        "convenience_fees_with_tax": "6",
+        "order_restaurant_bill": "214",
+        "total_tax_including_platform_fee": "10",
+        "order_total": "250",
+        "payment_method": "UPI",
+        "order_items": [
+          { "name": "Chicken Burger", "quantity": "1", "final_price": "200.00", "is_veg": "0" }
+        ]
+      }
+    ]
+  }
+}
